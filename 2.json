@@ -1,0 +1,7 @@
+{
+    "name": "hp",
+    "cost": 12000,
+    "speed": "middle",
+    "quality": "middle",
+    "weight" : "light"
+}

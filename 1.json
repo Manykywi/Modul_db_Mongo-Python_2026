@@ -1,0 +1,7 @@
+{
+    "name": "lenovo",
+    "cost": 10000,
+    "speed": "low",
+    "quality": "low",
+    "weight" : "very-light"
+}
