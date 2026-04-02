@@ -39,8 +39,12 @@ elif mode == "score":
             "score": score
         })
 
-    # сортування по score
+    # сортування
     results.sort(key=lambda x: x["score"], reverse=True)
+
+
+    for r in results:
+        print(r)
 
     best = results[0]
 
@@ -49,3 +53,4 @@ elif mode == "score":
     print("Вибір зроблено на основі зваженої суми критеріїв:")
     print("cost(min)=0.4, speed=0.2, quality=0.2, weight=0.2")
     print("Максимальний інтегральний бал:", best["score"])
+
